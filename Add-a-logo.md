@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/<XinxinTaiCoder>/<RoboQA>/main/RoboQA%20Logo%2020251023.png" alt="RoboQA Logo" width="220"/>
+  <img src="https://raw.githubusercontent.com/XinxinTaiCoder/RoboQA/main/RoboQA%20Logo%2020251023.png" alt="RoboQA Logo" width="220"/>
 </p>
 
 <h1 align="center">RoboQA Wiki</h1>
@@ -37,4 +37,15 @@ It acts as a **QA layer** between data acquisition and model training — catchi
 | Component | Description |
 |------------|-------------|
 | **Temporal QA** | Checks time alignment between LiDAR, camera, radar, and IMU |
-| **Anomaly Detector** | Identifies missing frames, corrupted files, and degraded
+| **Anomaly Detector** | Identifies missing frames, corrupted files, and degraded signals |
+| **Visualizer** | Generates synchronization and anomaly reports |
+| **ROS2 Bridge** | Integrates with existing data collection pipelines |
+
+---
+
+## 🚀 Quick Start
+
+1. Clone the main repository:
+   ```bash
+   git clone https://github.com/XinxinTaiCoder/RoboQA.git
+<img width="1536" height="1024" alt="RoboQA Logo 20251023" src="https://github.com/user-attachments/assets/d901dde2-bf06-45ec-b32f-e53a7dc4113b" />
