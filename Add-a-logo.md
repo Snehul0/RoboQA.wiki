@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/<your-username>/<your-repo-name>/main/RoboQA%20Logo%2020251023.png" alt="RoboQA Logo" width="220"/>
+  <img src="https://raw.githubusercontent.com/<XinxinTaiCoder>/<RoboQA>/main/RoboQA%20Logo%2020251023.png" alt="RoboQA Logo" width="220"/>
 </p>
 
 <h1 align="center">RoboQA Wiki</h1>
