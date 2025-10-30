@@ -19,3 +19,8 @@ He has collected long hours of data from robot and want to know if this data is 
 He has technical background but don't wanna do manual work
 
 Dr. Carter, a Postdoctoral Researcher at a university robotics lab. To publish novel research with reproducible results. He is tired of wasting months training models on public datasets of unknown quality. He wants to confidently state that his own collected data is high-quality. Ben is an expert in his research domain (e.g., sensor fusion, 3D perception) and proficient with ML frameworks (PyTorch, TensorFlow) and Python.
+
+
+
+Technical - User Story:
+Dharinesh is a software manager. He looks over tool maintenance and scalability testing. He and his team works on testing tool for large and multi sensor datasets to compare and improve/fix bugs. He is highly technical and knows how to perform QA testing.
