@@ -19,5 +19,3 @@ He has collected long hours of data from robot and want to know if this data is 
 He has technical background but don't wanna do manual work
 
 Dr. Carter, a Postdoctoral Researcher at a university robotics lab. To publish novel research with reproducible results. He is tired of wasting months training models on public datasets of unknown quality. He wants to confidently state that his own collected data is high-quality. Ben is an expert in his research domain (e.g., sensor fusion, 3D perception) and proficient with ML frameworks (PyTorch, TensorFlow) and Python.
-
-Dr. Jenkins, Director of Autonomous Systems. To maximize the ROI of her multi-million dollar data collection and R&D budget. She needs to justify her team's spending and make high-level strategic decisions about data acquisition, annotation, and compute. Dr. Jenkins is maybe a former engineer or PhD. She no longer codes, but she understands the technical challenges (sensor fusion, data quality) and their business impact (cost, performance) perfectly.
