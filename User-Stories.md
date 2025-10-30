@@ -20,7 +20,7 @@ He has technical background but don't wanna do manual work
 
 Dr. Carter, a Postdoctoral Researcher at a university robotics lab. To publish novel research with reproducible results. He is tired of wasting months training models on public datasets of unknown quality. He wants to confidently state that his own collected data is high-quality. Ben is an expert in his research domain (e.g., sensor fusion, 3D perception) and proficient with ML frameworks (PyTorch, TensorFlow) and Python.
 
-
+Student in lab who uis working on autonmous vehicle project purpose: wanna apply reinforcment learning application need to know quality of data to know robustness a in reinforcement learning we need some bad data so that our agent can recover from the mistakes that will encounter, so this bad data is good that can help to recover but we also need to balance good and bad data so quality analysis of data will really give the idea of robustness and performance of the agent
 
 Technical - User Story:
 Dharinesh is a software manager. He looks over tool maintenance and scalability testing. He and his team works on testing tool for large and multi sensor datasets to compare and improve/fix bugs. He is highly technical and knows how to perform QA testing.
